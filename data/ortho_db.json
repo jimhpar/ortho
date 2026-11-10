@@ -1,0 +1,360 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Super Administrator",
+      "email": "admin@ortho.app",
+      "passwordHash": "$2a$10$pxuKyhGbr/mppO3Wxp83du4m/YLIQNFZC3kWY5fqvfK8wijOvQ07m",
+      "role": "SUPERADMIN",
+      "currency": "BDT",
+      "monthlyBudget": 150000,
+      "createdAt": "2026-11-09T09:16:51.601Z"
+    },
+    {
+      "id": "usr_demo",
+      "name": "Tanvir Ahmed",
+      "email": "user@ortho.app",
+      "passwordHash": "$2a$10$wSQlRNHqe.iEcJRigQTBr.WXvVnC.1uW0I4aj7F12PTcKyJCqLpiq",
+      "role": "USER",
+      "currency": "BDT",
+      "monthlyBudget": 50000,
+      "createdAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "id": "usr_1794215842822_4bw1e",
+      "name": "Rahim Uddin",
+      "email": "rahim@test.com",
+      "passwordHash": "$2a$10$xA7q.mu9f/fX3uwhF2ySfub9jcexR9oULaOD4kvJ4RYGe1FrGZZsa",
+      "role": "USER",
+      "currency": "BDT",
+      "monthlyBudget": 60000,
+      "createdAt": "2026-11-09T09:17:22.896Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_1",
+      "userId": null,
+      "name": "Fine Dining & Food",
+      "icon": "Utensils",
+      "color": "#F97316"
+    },
+    {
+      "id": "cat_2",
+      "userId": null,
+      "name": "Groceries & Market",
+      "icon": "ShoppingCart",
+      "color": "#10B981"
+    },
+    {
+      "id": "cat_3",
+      "userId": null,
+      "name": "Transportation & Fuel",
+      "icon": "Car",
+      "color": "#06B6D4"
+    },
+    {
+      "id": "cat_4",
+      "userId": null,
+      "name": "Bills & Utilities",
+      "icon": "Receipt",
+      "color": "#6366F1"
+    },
+    {
+      "id": "cat_5",
+      "userId": null,
+      "name": "Health & Medicine",
+      "icon": "HeartPulse",
+      "color": "#EC4899"
+    },
+    {
+      "id": "cat_6",
+      "userId": null,
+      "name": "Shopping & Lifestyle",
+      "icon": "ShoppingBag",
+      "color": "#8B5CF6"
+    }
+  ],
+  "incomeSources": [
+    {
+      "id": "src_1",
+      "userId": null,
+      "name": "Executive Salary",
+      "icon": "Briefcase"
+    },
+    {
+      "id": "src_2",
+      "userId": null,
+      "name": "Software Freelancing",
+      "icon": "Laptop"
+    },
+    {
+      "id": "src_3",
+      "userId": null,
+      "name": "Stock Dividend / Profit",
+      "icon": "TrendingUp"
+    },
+    {
+      "id": "src_4",
+      "userId": null,
+      "name": "Rental Income",
+      "icon": "Home"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_1794217394634_v0fj",
+      "userId": "usr_admin",
+      "type": "EXPENSE",
+      "amount": 320,
+      "category": "Food & Dining",
+      "note": "biri",
+      "date": "2026-11-09",
+      "createdAt": "2026-11-09T09:43:14.634Z"
+    },
+    {
+      "id": "txn_1",
+      "userId": "usr_demo",
+      "type": "INCOME",
+      "amount": 65000,
+      "source": "Monthly Salary",
+      "note": "November Base Salary",
+      "date": "2026-11-06",
+      "createdAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "id": "txn_2",
+      "userId": "usr_demo",
+      "type": "EXPENSE",
+      "amount": 450,
+      "category": "Food & Dining",
+      "note": "Lunch with team",
+      "date": "2026-11-09",
+      "createdAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "id": "txn_3",
+      "userId": "usr_demo",
+      "type": "EXPENSE",
+      "amount": 2800,
+      "category": "Groceries & Market",
+      "note": "Weekly vegetable & pantry shopping",
+      "date": "2026-11-08",
+      "createdAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "id": "txn_4",
+      "userId": "usr_demo",
+      "type": "EXPENSE",
+      "amount": 1500,
+      "category": "Bills & Utilities",
+      "note": "Internet fiber bill payment",
+      "date": "2026-11-06",
+      "createdAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "id": "txn_5",
+      "userId": "usr_demo",
+      "type": "INVESTMENT",
+      "amount": 5000,
+      "source": "City Bank Islamic DPS",
+      "note": "Monthly DPS Installment",
+      "date": "2026-11-08",
+      "createdAt": "2026-11-09T09:16:51.671Z"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "market": "WORLD",
+      "price": 228.45,
+      "change": 3.25,
+      "changePercent": 1.44,
+      "currency": "USD",
+      "volume": "54.2M",
+      "high24h": 229.8,
+      "low24h": 225.1,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. (Google)",
+      "market": "WORLD",
+      "price": 176.82,
+      "change": 2.14,
+      "changePercent": 1.22,
+      "currency": "USD",
+      "volume": "28.9M",
+      "high24h": 178.5,
+      "low24h": 174.9,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "market": "WORLD",
+      "price": 145.6,
+      "change": -1.85,
+      "changePercent": -1.25,
+      "currency": "USD",
+      "volume": "76.4M",
+      "high24h": 148.2,
+      "low24h": 144.1,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "market": "WORLD",
+      "price": 312.15,
+      "change": 14.8,
+      "changePercent": 4.97,
+      "currency": "USD",
+      "volume": "88.1M",
+      "high24h": 315,
+      "low24h": 298.5,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500 Index",
+      "market": "WORLD",
+      "price": 5985.3,
+      "change": 22.4,
+      "changePercent": 0.38,
+      "currency": "USD",
+      "volume": "3.8B",
+      "high24h": 5998,
+      "low24h": 5960,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "GP",
+      "name": "Grameenphone Ltd.",
+      "market": "BANGLADESH",
+      "price": 314.5,
+      "change": 4.2,
+      "changePercent": 1.35,
+      "currency": "BDT",
+      "volume": "1.4M",
+      "high24h": 318,
+      "low24h": 310,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "BATBC",
+      "name": "British American Tobacco BD",
+      "market": "BANGLADESH",
+      "price": 412,
+      "change": -3.5,
+      "changePercent": -0.84,
+      "currency": "BDT",
+      "volume": "890K",
+      "high24h": 418.5,
+      "low24h": 409,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "SQURPHARMA",
+      "name": "Square Pharmaceuticals PLC",
+      "market": "BANGLADESH",
+      "price": 228.6,
+      "change": 1.8,
+      "changePercent": 0.79,
+      "currency": "BDT",
+      "volume": "2.1M",
+      "high24h": 230,
+      "low24h": 226.5,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "BRACBANK",
+      "name": "BRAC Bank PLC",
+      "market": "BANGLADESH",
+      "price": 58.4,
+      "change": 1.2,
+      "changePercent": 2.1,
+      "currency": "BDT",
+      "volume": "4.5M",
+      "high24h": 59.2,
+      "low24h": 56.8,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    },
+    {
+      "ticker": "BEXIMCO",
+      "name": "Beximco Limited",
+      "market": "BANGLADESH",
+      "price": 115.6,
+      "change": -0.4,
+      "changePercent": -0.34,
+      "currency": "BDT",
+      "volume": "1.8M",
+      "high24h": 117,
+      "low24h": 114.8,
+      "updatedAt": "2026-11-09T09:16:51.671Z"
+    }
+  ],
+  "investmentOffers": [
+    {
+      "id": "off_1",
+      "bankName": "BRAC Bank PLC",
+      "title": "Prothom Fixed Deposit (FDR)",
+      "type": "FDR",
+      "interestRate": 8.75,
+      "tenure": "1 Year - 3 Years",
+      "minAmount": 50000,
+      "riskLevel": "LOW",
+      "tag": "Guaranteed Return",
+      "affiliateUrl": "https://www.bracbank.com",
+      "description": "Earn attractive profit with flexible quarterly or monthly interest payout directly into your account.",
+      "clicksCount": 343,
+      "isActive": true
+    },
+    {
+      "id": "off_2",
+      "bankName": "City Bank Islamic",
+      "title": "Mudaraba Monthly DPS Scheme",
+      "type": "DPS",
+      "interestRate": 9.2,
+      "tenure": "3 to 5 Years",
+      "minAmount": 1000,
+      "riskLevel": "LOW",
+      "tag": "100% Shariah Compliant",
+      "affiliateUrl": "https://www.thecitybank.com",
+      "description": "Disciplined monthly savings under Islamic Shariah principles with high expected profit rate.",
+      "clicksCount": 522,
+      "isActive": true
+    },
+    {
+      "id": "off_3",
+      "bankName": "IDLC Finance",
+      "title": "IDLC Balanced Mutual Fund",
+      "type": "MUTUAL_FUND",
+      "interestRate": 11.5,
+      "tenure": "Flexible Open-Ended",
+      "minAmount": 5000,
+      "riskLevel": "MEDIUM",
+      "tag": "High Capital Growth",
+      "affiliateUrl": "https://idlc.com",
+      "description": "Professionally managed portfolio of top DSE stocks & fixed income assets aiming for long-term compound growth.",
+      "clicksCount": 288,
+      "isActive": true
+    },
+    {
+      "id": "off_4",
+      "bankName": "Eastern Bank Ltd (EBL)",
+      "title": "EBL Max Saver DPS",
+      "type": "DPS",
+      "interestRate": 8.9,
+      "tenure": "5 Years",
+      "minAmount": 2000,
+      "riskLevel": "LOW",
+      "tag": "Popular Choice",
+      "affiliateUrl": "https://www.ebl.com.bd",
+      "description": "High yielding deposit pension scheme with complimentary life insurance coverage.",
+      "clicksCount": 195,
+      "isActive": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Ortho (অর্থ) — Personal Finance",
+  "short_name": "Ortho",
+  "description": "Minimalist Personal Finance App with TK Ribbon Meter & AI Insights",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0D1117",
+  "theme_color": "#0D1117",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Spend",
+      "short_name": "Spend",
+      "description": "Add new expense with TK Meter",
+      "url": "/dashboard?action=quick_spend"
+    },
+    {
+      "name": "Monthly History",
+      "short_name": "History",
+      "description": "View this month's transactions",
+      "url": "/history"
+    }
+  ]
+}
+
