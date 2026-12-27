@@ -3,7 +3,14 @@ import bcrypt from "bcryptjs";
 import { cookies, headers } from "next/headers";
 import { UserRole } from "./types";
 
-const JWT_SECRET = process.env.JWT_SECRET || "ortho-secure-finance-secret-key-2026";
+function getJwtSecret(): string {
+  const secret = process.env.JWT_SECRET;
+  if (!secret) {
+    throw new Error("JWT_SECRET is not set. Add it to .env.local");
+  }
+  return secret;
+}
+
 export const AUTH_COOKIE_NAME = "ortho_session";
 
 export interface SessionPayload {
@@ -22,12 +29,12 @@ export function verifyPassword(password: string, hash: string): boolean {
 }
 
 export function signToken(payload: SessionPayload): string {
-  return jwt.sign(payload, JWT_SECRET, { expiresIn: "30d" });
+  return jwt.sign(payload, getJwtSecret(), { expiresIn: "30d" });
 }
 
 export function verifyToken(token: string): SessionPayload | null {
   try {
-    return jwt.verify(token, JWT_SECRET) as SessionPayload;
+    return jwt.verify(token, getJwtSecret()) as SessionPayload;
   } catch {
     return null;
   }
